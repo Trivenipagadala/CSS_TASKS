@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Tasks</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1e1b4b, #4c1d95, #7e22ce);
+            padding: 50px 20px;
+            color: white;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #ddd6fe;
+            font-size: 16px;
+        }
+
+        .task-count {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 8px 18px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.15);
+            font-size: 13px;
+        }
+
+        .task-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            list-style: none;
+        }
+
+        .task-list li {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 14px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .task-list li:hover {
+            background: rgba(255,255,255,0.23);
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .task-list a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .number {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 9px;
+            background: #a78bfa;
+            color: #2e1065;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #ddd6fe;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 35px 15px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .task-list {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎨 CSS Tasks</h1>
+            <p>My CSS Practice Tasks & Examples</p>
+            <span class="task-count">10 Practice Tasks</span>
+        </header>
+
+        <ul class="task-list">
+
+            <li>
+                <a href="bouncing.html">
+                    <span class="number">01</span>
+                    Bouncing
+                </a>
+            </li>
+
+            <li>
+                <a href="card.html">
+                    <span class="number">02</span>
+                    Card
+                </a>
+            </li>
+
+            <li>
+                <a href="flexbox.html">
+                    <span class="number">03</span>
+                    Flexbox
+                </a>
+            </li>
+
+            <li>
+                <a href="flex-layout.html">
+                    <span class="number">04</span>
+                    Flex Layout
+                </a>
+            </li>
+
+            <li>
+                <a href="grid area.html">
+                    <span class="number">05</span>
+                    Grid Area
+                </a>
+            </li>
+
+            <li>
+                <a href="grid.html">
+                    <span class="number">06</span>
+                    Grid
+                </a>
+            </li>
+
+            <li>
+                <a href="grid2.html">
+                    <span class="number">07</span>
+                    Grid 2
+                </a>
+            </li>
+
+            <li>
+                <a href="gridlayout.html">
+                    <span class="number">08</span>
+                    Grid Layout
+                </a>
+            </li>
+
+            <li>
+                <a href="moon.html">
+                    <span class="number">09</span>
+                    Moon
+                </a>
+            </li>
+
+            <li>
+                <a href="signals.html">
+                    <span class="number">10</span>
+                    Signals
+                </a>
+            </li>
+
+        </ul>
+
+
+    </div>
+
+</body>
+</html>
